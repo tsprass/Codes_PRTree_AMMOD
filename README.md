@@ -2,7 +2,7 @@
 
 Reproducible R code, datasets, simulation outputs, and figures for the paper:
 
-> Prass, T. S., Neimaier, A. S., & Pumi, G. (2026). *Handling Missing Data in Probabilistic Regression Trees*. **Applied Mathematical Modelling**, 117450. https://doi.org/10.1016/j.apm.2026.117450
+> Prass, T. S., Neimaier, A. S., & Pumi, G. (2027). *Handling missing data in probabilistic regression trees*. **Applied Mathematical Modelling**, 165, 117450. https://doi.org/10.1016/j.apm.2026.117450
 
 Compares Probabilistic Regression Trees ([PRTree](https://github.com/tsprass/PRTree)) and CART on regression datasets with missing values.
 
@@ -87,12 +87,15 @@ R packages used by the scripts above: `dplyr`, `jsonlite`, `ggplot2`, `gridExtra
 If you use this code, please cite:
 
 ```bibtex
-@article{prass2026prtree,
-  title   = {Handling Missing Data in Probabilistic Regression Trees},
-  author  = {Prass, Taiane Schaedler and Neimaier, Alisson Silva and Pumi, Guilherme},
+@article{PRASS2027117450,
+  title   = {Handling missing data in probabilistic regression trees},
+  author  = {Taiane Schaedler Prass and Alisson Silva Neimaier and Guilherme Pumi},
   journal = {Applied Mathematical Modelling},
-  year    = {2026},
+  volume  = {165},
   pages   = {117450},
-  doi     = {10.1016/j.apm.2026.117450}
+  year    = {2027},
+  issn    = {0307-904X},
+  doi     = {10.1016/j.apm.2026.117450},
+  url     = {https://www.sciencedirect.com/science/article/pii/S0307904X26007110}
 }
 ```
