@@ -26,7 +26,7 @@ Datasets without missing values (medium n)
 - Airfoil Self-Noise  UCI id 291  (1503, 5)   [Airfoil]
 - Concrete Compressive Strength  UCI id 165  (1030, 8)   [Concrete]
   NOTE: not used in the main analysis, but it IS used in the semi-synthetic
-  studies (scripts 07 to 09), read from data/individual_complete/.
+  studies (script 07), read from data/individual_complete/.
 
 Datasets without missing values (small n)
 -----------------------------------------

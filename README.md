@@ -1,6 +1,10 @@
-# Codes_PRTree_paper
+# Codes_PRTree_AMMOD
 
-Code for the PRTree-related papers: comparison of PRTree and CART on regression datasets with missing values.
+Reproducible R code, datasets, simulation outputs, and figures for the paper:
+
+> Prass, T. S., Neimaier, A. S., & Pumi, G. (2026). *Handling Missing Data in Probabilistic Regression Trees*. **Applied Mathematical Modelling**, 117450. https://doi.org/10.1016/j.apm.2026.117450
+
+Compares Probabilistic Regression Trees ([PRTree](https://github.com/tsprass/PRTree)) and CART on regression datasets with missing values.
 
 > **Status:** All core analysis scripts for the paper (01 through 07), empirical diagnostics, and exploratory supplementary materials have been reviewed and published.
 
@@ -51,12 +55,12 @@ Exploratory studies conducted to assess PRTree performance under different missi
 - **Scenario 2 (`results_semisynthetic_strong/`):** Missingness concentrated selectively in the strongest half of predictors ($\lceil p/2 \rceil$), with two-tail removal under MNAR.
 - **Scenario 3 (`results_semisynthetic_mech/`):** Missing values induced across all predictors indiscriminately under MCAR, MAR, and two-tail MNAR.
 
-> 🌐 **Interactive Online Report:** [View the rendered supplementary report directly in your browser](https://htmlpreview.github.io/?https://github.com/tsprass/Codes_PRTree_paper/blob/main/Supplementary_semisynthetic_studies.html) (includes floating table of contents, native ggplot2 boxplots, heatmaps, and highlighted performance tables).
+> 🌐 **Interactive Online Report:** [View the rendered supplementary report directly in your browser](https://htmlpreview.github.io/?https://github.com/tsprass/Codes_PRTree_AMMOD/blob/main/Supplementary_semisynthetic_studies.html) (includes floating table of contents, native ggplot2 boxplots, heatmaps, and highlighted performance tables).
 
 | File | Description |
 |---|---|
 | `Supplementary_semisynthetic_studies.Rmd` | R Markdown source generating the full comparative analysis, native ggplot2 boxplots and heatmaps, and summary tables for the exploratory studies. |
-| `Supplementary_semisynthetic_studies.html` | Self-contained, rendered HTML report with native table of contents. [Open online via htmlpreview](https://htmlpreview.github.io/?https://github.com/tsprass/Codes_PRTree_paper/blob/main/Supplementary_semisynthetic_studies.html). |
+| `Supplementary_semisynthetic_studies.html` | Self-contained, rendered HTML report with native table of contents. [Open online via htmlpreview](https://htmlpreview.github.io/?https://github.com/tsprass/Codes_PRTree_AMMOD/blob/main/Supplementary_semisynthetic_studies.html). |
 
 ## Data and Results
 
@@ -77,3 +81,18 @@ Exploratory studies conducted to assess PRTree performance under different missi
 R packages used by the scripts above: `dplyr`, `jsonlite`, `ggplot2`, `gridExtra`, `cowplot`, `ggpubr`, `lubridate`, `stringr`, `knitr`, `ucimlrepo`, `purrr`, `mlbench`, `parallel`, `rpart`, `tibble` and `PRTree`.
 
 `get_folds()` calls the internal function `PRTree:::.sample.stratified_folds`, which is not exported, so results may depend on the installed PRTree version.
+
+## Citation
+
+If you use this code, please cite:
+
+```bibtex
+@article{prass2026prtree,
+  title   = {Handling Missing Data in Probabilistic Regression Trees},
+  author  = {Prass, Taiane Schaedler and Neimaier, Alisson Silva and Pumi, Guilherme},
+  journal = {Applied Mathematical Modelling},
+  year    = {2026},
+  pages   = {117450},
+  doi     = {10.1016/j.apm.2026.117450}
+}
+```
